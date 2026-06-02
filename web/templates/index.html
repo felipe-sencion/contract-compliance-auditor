@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contract Compliance Auditor</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header class="container">
+        <nav>
+            <ul>
+                <li><strong>🔍 Contract Compliance Auditor</strong></li>
+            </ul>
+            <ul>
+                <li><a href="#portfolio" class="tab-link active" data-tab="portfolio">Portfolio</a></li>
+                <li><a href="#audit" class="tab-link" data-tab="audit">Audit</a></li>
+                <li><a href="#chat" class="tab-link" data-tab="chat">Ask Agent</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Portfolio Tab -->
+        <section id="portfolio" class="tab-content active">
+            <h2>Portfolio Overview</h2>
+
+            <div class="grid">
+                <article>
+                    <header>Contracts</header>
+                    <p class="stat">{{ stats.total_contracts }}</p>
+                    <footer>{{ stats.active }} active · {{ stats.expired }} expired</footer>
+                </article>
+                <article>
+                    <header>Ledger Entries</header>
+                    <p class="stat">{{ stats.ledger_entries }}</p>
+                    <footer>Accruals + Payments</footer>
+                </article>
+                <article class="risk">
+                    <header>⚠️ Post-Expiry Accruals</header>
+                    <p class="stat">${{ "{:,.0f}".format(stats.post_expiry_accruals) }}</p>
+                    <footer>Since Sep 2024 on expired contracts</footer>
+                </article>
+            </div>
+
+            <h3>Contracts</h3>
+            <figure>
+                <table role="grid">
+                    <thead>
+                        <tr>
+                            <th>Contract ID</th>
+                            <th>Vendor</th>
+                            <th>Type</th>
+                            <th>Start</th>
+                            <th>End</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for c in contracts %}
+                        <tr class="{{ 'expired-row' if c.status == 'expired' else '' }}">
+                            <td><code>{{ c.contract_id }}</code></td>
+                            <td>{{ c.vendor }}</td>
+                            <td>{{ c.type }}</td>
+                            <td>{{ c.start_date }}</td>
+                            <td>{{ c.end_date }}</td>
+                            <td>
+                                <span class="badge {{ c.status }}">{{ c.status }}</span>
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </figure>
+
+            <h3>Recent Ledger Activity</h3>
+            <figure>
+                <table role="grid">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Vendor</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for e in ledger|sort(attribute='entry_date', reverse=True) %}
+                        <tr class="{{ 'payment-row' if e.type == 'payment' else '' }}">
+                            <td>{{ e.entry_date }}</td>
+                            <td>{{ e.vendor }}</td>
+                            <td><span class="badge {{ e.type }}">{{ e.type }}</span></td>
+                            <td class="{{ 'negative' if e.amount < 0 else '' }}">
+                                ${{ "{:,.0f}".format(e.amount) }}
+                            </td>
+                            <td>{{ e.description }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </figure>
+        </section>
+
+        <!-- Audit Tab -->
+        <section id="audit" class="tab-content">
+            <h2>AI Compliance Audit</h2>
+            <p>Run a comprehensive AI-powered audit of all contracts against accounting records.</p>
+
+            <div class="button-row">
+                <button id="run-audit-btn" onclick="runAudit()">🚀 Run Full Audit</button>
+                <button id="run-checklist-btn" class="secondary" onclick="runChecklist()">📋 Generate Checklist</button>
+                <button id="reset-btn" class="outline" onclick="resetAgent()">🔄 Reset</button>
+            </div>
+
+            <div id="audit-loading" class="loading" style="display:none;">
+                <p aria-busy="true">Agent is analyzing contracts and ledger entries...</p>
+            </div>
+
+            <article id="audit-result" style="display:none;">
+                <div id="audit-content"></div>
+            </article>
+        </section>
+
+        <!-- Chat Tab -->
+        <section id="chat" class="tab-content">
+            <h2>Ask the Agent</h2>
+            <p>Ask follow-up questions about the contract portfolio or audit findings.</p>
+
+            <div id="chat-messages"></div>
+
+            <form onsubmit="sendMessage(event)">
+                <div class="grid">
+                    <input type="text" id="chat-input" placeholder="e.g., Which contracts expire in Q4? Are there other Broadcom-like patterns?" />
+                    <button type="submit">Send</button>
+                </div>
+            </form>
+
+            <details>
+                <summary>Example questions</summary>
+                <ul>
+                    <li><a href="#" onclick="askQuestion('Which contracts have the same pattern as Broadcom?')">Which contracts have the same pattern as Broadcom?</a></li>
+                    <li><a href="#" onclick="askQuestion('What is the total financial exposure from phantom accruals?')">What is the total financial exposure from phantom accruals?</a></li>
+                    <li><a href="#" onclick="askQuestion('Generate a quarterly audit checklist')">Generate a quarterly audit checklist</a></li>
+                    <li><a href="#" onclick="askQuestion('Which active contracts are at highest risk when they expire?')">Which active contracts are at highest risk when they expire?</a></li>
+                    <li><a href="#" onclick="askQuestion('Summarize all critical findings in 3 bullet points')">Summarize all critical findings in 3 bullet points</a></li>
+                </ul>
+            </details>
+        </section>
+    </main>
+
+    <footer class="container">
+        <small>Contract Compliance Auditor POC · Powered by Amazon Bedrock (Claude Sonnet 4) · DFSA Team</small>
+    </footer>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

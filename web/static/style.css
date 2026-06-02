@@ -1,0 +1,131 @@
+/* Contract Compliance Auditor - Custom Styles */
+
+:root {
+    --risk-critical: #dc3545;
+    --risk-high: #fd7e14;
+    --risk-medium: #ffc107;
+    --risk-low: #28a745;
+    --badge-active: #28a745;
+    --badge-expired: #dc3545;
+    --badge-accrual: #6f42c1;
+    --badge-payment: #17a2b8;
+}
+
+/* Stats cards */
+.stat {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+    text-align: center;
+}
+
+article.risk .stat {
+    color: var(--risk-critical);
+}
+
+article header {
+    text-align: center;
+    font-weight: 600;
+}
+
+article footer {
+    text-align: center;
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+
+/* Badges */
+.badge {
+    display: inline-block;
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.badge.active { background: var(--badge-active); color: white; }
+.badge.expired { background: var(--badge-expired); color: white; }
+.badge.accrual { background: var(--badge-accrual); color: white; }
+.badge.payment { background: var(--badge-payment); color: white; }
+
+/* Table rows */
+.expired-row { opacity: 0.7; }
+.payment-row td { font-style: italic; }
+.negative { color: var(--badge-payment); font-weight: 600; }
+
+/* Tabs */
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+
+.tab-link {
+    cursor: pointer;
+    text-decoration: none;
+}
+.tab-link.active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Button row */
+.button-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Loading */
+.loading {
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Audit result */
+#audit-content {
+    line-height: 1.6;
+}
+
+#audit-content h1 { font-size: 1.6rem; margin-top: 1.5rem; }
+#audit-content h2 { font-size: 1.3rem; margin-top: 1.2rem; }
+#audit-content h3 { font-size: 1.1rem; margin-top: 1rem; }
+#audit-content table { font-size: 0.85rem; }
+#audit-content ul, #audit-content ol { padding-left: 1.5rem; }
+
+/* Chat */
+#chat-messages {
+    max-height: 60vh;
+    overflow-y: auto;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border: 1px solid var(--pico-muted-border-color);
+    border-radius: 8px;
+    min-height: 200px;
+}
+
+.chat-msg {
+    margin-bottom: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+}
+
+.chat-msg.user {
+    background: var(--pico-primary-background);
+    color: var(--pico-primary-inverse);
+    margin-left: 20%;
+    text-align: right;
+}
+
+.chat-msg.assistant {
+    background: var(--pico-card-background-color);
+    border: 1px solid var(--pico-muted-border-color);
+    margin-right: 10%;
+}
+
+.chat-msg.assistant h1 { font-size: 1.3rem; }
+.chat-msg.assistant h2 { font-size: 1.1rem; }
+.chat-msg.assistant h3 { font-size: 1rem; }
+.chat-msg.assistant table { font-size: 0.8rem; }
+
+/* Scrollbar */
+#chat-messages::-webkit-scrollbar { width: 6px; }
+#chat-messages::-webkit-scrollbar-thumb { background: #888; border-radius: 3px; }
