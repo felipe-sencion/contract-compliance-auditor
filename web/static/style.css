@@ -67,6 +67,32 @@ article footer {
     text-decoration: underline;
 }
 
+/* Buttons - lighter backgrounds for better text readability */
+button, [type="submit"] {
+    background-color: #4da6d9;
+    border-color: #4da6d9;
+    color: #fff;
+}
+button:hover, [type="submit"]:hover {
+    background-color: #3a8fbf;
+    border-color: #3a8fbf;
+}
+button.secondary {
+    background-color: #6cbf84;
+    border-color: #6cbf84;
+    color: #fff;
+}
+button.secondary:hover {
+    background-color: #5aad72;
+    border-color: #5aad72;
+}
+
+/* User chat bubble - lighter too */
+.chat-msg.user {
+    background: #5db8e0;
+    color: #fff;
+}
+
 /* Button row */
 .button-row {
     display: flex;
@@ -109,8 +135,6 @@ article footer {
 }
 
 .chat-msg.user {
-    background: var(--pico-primary-background);
-    color: var(--pico-primary-inverse);
     margin-left: 20%;
     text-align: right;
 }
