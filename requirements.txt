@@ -1,0 +1,5 @@
+boto3>=1.34.0
+numpy==1.26.4
+pandas==2.1.4
+python-dateutil>=2.8.0
+# streamlit>=1.31.0  # Uncomment when GCC is upgraded or use a different machine

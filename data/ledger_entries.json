@@ -1,0 +1,332 @@
+[
+  {
+    "entry_id": "JE-2022-10-001",
+    "contract_id": "ROYALTY-2018-001",
+    "vendor": "Broadcom (Avago)",
+    "entry_date": "2022-10-31",
+    "type": "accrual",
+    "amount": 750000,
+    "description": "Monthly royalty accrual - Broadcom patent settlement",
+    "period": "2022-10"
+  },
+  {
+    "entry_id": "JE-2022-11-001",
+    "contract_id": "ROYALTY-2018-001",
+    "vendor": "Broadcom (Avago)",
+    "entry_date": "2022-11-30",
+    "type": "accrual",
+    "amount": 750000,
+    "description": "Monthly royalty accrual - Broadcom patent settlement",
+    "period": "2022-11"
+  },
+  {
+    "entry_id": "JE-2022-12-001",
+    "contract_id": "ROYALTY-2018-001",
+    "vendor": "Broadcom (Avago)",
+    "entry_date": "2022-12-31",
+    "type": "accrual",
+    "amount": 750000,
+    "description": "Monthly royalty accrual - Broadcom patent settlement",
+    "period": "2022-12"
+  },
+  {
+    "entry_id": "JE-2023-01-001",
+    "contract_id": "ROYALTY-2018-001",
+    "vendor": "Broadcom (Avago)",
+    "entry_date": "2023-01-31",
+    "type": "accrual",
+    "amount": 750000,
+    "description": "Monthly royalty accrual - Broadcom patent settlement",
+    "period": "2023-01"
+  },
+  {
+    "entry_id": "JE-2023-06-001",
+    "contract_id": "ROYALTY-2018-001",
+    "vendor": "Broadcom (Avago)",
+    "entry_date": "2023-06-30",
+    "type": "accrual",
+    "amount": 750000,
+    "description": "Monthly royalty accrual - Broadcom patent settlement",
+    "period": "2023-06"
+  },
+  {
+    "entry_id": "JE-2024-01-001",
+    "contract_id": "ROYALTY-2018-001",
+    "vendor": "Broadcom (Avago)",
+    "entry_date": "2024-01-31",
+    "type": "accrual",
+    "amount": 750000,
+    "description": "Monthly royalty accrual - Broadcom patent settlement",
+    "period": "2024-01"
+  },
+  {
+    "entry_id": "JE-2024-06-001",
+    "contract_id": "ROYALTY-2018-001",
+    "vendor": "Broadcom (Avago)",
+    "entry_date": "2024-06-30",
+    "type": "accrual",
+    "amount": 750000,
+    "description": "Monthly royalty accrual - Broadcom patent settlement",
+    "period": "2024-06"
+  },
+  {
+    "entry_id": "JE-2025-01-001",
+    "contract_id": "ROYALTY-2018-001",
+    "vendor": "Broadcom (Avago)",
+    "entry_date": "2025-01-31",
+    "type": "accrual",
+    "amount": 750000,
+    "description": "Monthly royalty accrual - Broadcom patent settlement",
+    "period": "2025-01"
+  },
+  {
+    "entry_id": "JE-2025-03-001",
+    "contract_id": "ROYALTY-2018-001",
+    "vendor": "Broadcom (Avago)",
+    "entry_date": "2025-03-31",
+    "type": "accrual",
+    "amount": 750000,
+    "description": "Monthly royalty accrual - Broadcom patent settlement",
+    "period": "2025-03"
+  },
+  {
+    "entry_id": "JE-2022-09-PAY-001",
+    "contract_id": "ROYALTY-2018-001",
+    "vendor": "Broadcom (Avago)",
+    "entry_date": "2022-09-15",
+    "type": "payment",
+    "amount": -9000000,
+    "description": "Annual settlement payment - Broadcom (final payment)",
+    "period": "2022-09"
+  },
+  {
+    "entry_id": "JE-2025-01-002",
+    "contract_id": "ROYALTY-2019-008",
+    "vendor": "Qualcomm",
+    "entry_date": "2025-01-31",
+    "type": "accrual",
+    "amount": 1500000,
+    "description": "Monthly royalty accrual - Qualcomm wireless licensing",
+    "period": "2025-01"
+  },
+  {
+    "entry_id": "JE-2025-02-002",
+    "contract_id": "ROYALTY-2019-008",
+    "vendor": "Qualcomm",
+    "entry_date": "2025-02-28",
+    "type": "accrual",
+    "amount": 1500000,
+    "description": "Monthly royalty accrual - Qualcomm wireless licensing",
+    "period": "2025-02"
+  },
+  {
+    "entry_id": "JE-2025-03-002",
+    "contract_id": "ROYALTY-2019-008",
+    "vendor": "Qualcomm",
+    "entry_date": "2025-03-31",
+    "type": "accrual",
+    "amount": 1500000,
+    "description": "Monthly royalty accrual - Qualcomm wireless licensing",
+    "period": "2025-03"
+  },
+  {
+    "entry_id": "JE-2024-12-PAY-002",
+    "contract_id": "ROYALTY-2019-008",
+    "vendor": "Qualcomm",
+    "entry_date": "2024-12-15",
+    "type": "payment",
+    "amount": -4500000,
+    "description": "Q4 2024 quarterly payment - Qualcomm (final payment per contract)",
+    "period": "2024-12"
+  },
+  {
+    "entry_id": "JE-2025-01-003",
+    "contract_id": "ROYALTY-2020-015",
+    "vendor": "Dolby Laboratories",
+    "entry_date": "2025-01-31",
+    "type": "accrual",
+    "amount": 320000,
+    "description": "Monthly royalty accrual - Dolby audio codec licensing",
+    "period": "2025-01"
+  },
+  {
+    "entry_id": "JE-2025-02-003",
+    "contract_id": "ROYALTY-2020-015",
+    "vendor": "Dolby Laboratories",
+    "entry_date": "2025-02-28",
+    "type": "accrual",
+    "amount": 310000,
+    "description": "Monthly royalty accrual - Dolby audio codec licensing",
+    "period": "2025-02"
+  },
+  {
+    "entry_id": "JE-2025-03-003",
+    "contract_id": "ROYALTY-2020-015",
+    "vendor": "Dolby Laboratories",
+    "entry_date": "2025-03-31",
+    "type": "accrual",
+    "amount": 340000,
+    "description": "Monthly royalty accrual - Dolby audio codec licensing",
+    "period": "2025-03"
+  },
+  {
+    "entry_id": "JE-2025-03-PAY-003",
+    "contract_id": "ROYALTY-2020-015",
+    "vendor": "Dolby Laboratories",
+    "entry_date": "2025-03-20",
+    "type": "payment",
+    "amount": -970000,
+    "description": "Q1 2025 quarterly payment - Dolby",
+    "period": "2025-03"
+  },
+  {
+    "entry_id": "JE-2025-01-004",
+    "contract_id": "ROYALTY-2022-030",
+    "vendor": "Oracle Corporation",
+    "entry_date": "2025-01-31",
+    "type": "accrual",
+    "amount": 583333,
+    "description": "Monthly amortization - Oracle software prepayment",
+    "period": "2025-01"
+  },
+  {
+    "entry_id": "JE-2025-02-004",
+    "contract_id": "ROYALTY-2022-030",
+    "vendor": "Oracle Corporation",
+    "entry_date": "2025-02-28",
+    "type": "accrual",
+    "amount": 583333,
+    "description": "Monthly amortization - Oracle software prepayment",
+    "period": "2025-02"
+  },
+  {
+    "entry_id": "JE-2025-03-004",
+    "contract_id": "ROYALTY-2022-030",
+    "vendor": "Oracle Corporation",
+    "entry_date": "2025-03-31",
+    "type": "accrual",
+    "amount": 583333,
+    "description": "Monthly amortization - Oracle software prepayment",
+    "period": "2025-03"
+  },
+  {
+    "entry_id": "JE-2024-09-005",
+    "contract_id": "ROYALTY-2021-022",
+    "vendor": "NFL Properties",
+    "entry_date": "2024-09-30",
+    "type": "accrual",
+    "amount": 12500,
+    "description": "Monthly royalty accrual - NFL content licensing",
+    "period": "2024-09"
+  },
+  {
+    "entry_id": "JE-2024-10-005",
+    "contract_id": "ROYALTY-2021-022",
+    "vendor": "NFL Properties",
+    "entry_date": "2024-10-31",
+    "type": "accrual",
+    "amount": 12500,
+    "description": "Monthly royalty accrual - NFL content licensing",
+    "period": "2024-10"
+  },
+  {
+    "entry_id": "JE-2024-11-005",
+    "contract_id": "ROYALTY-2021-022",
+    "vendor": "NFL Properties",
+    "entry_date": "2024-11-30",
+    "type": "accrual",
+    "amount": 12500,
+    "description": "Monthly royalty accrual - NFL content licensing",
+    "period": "2024-11"
+  },
+  {
+    "entry_id": "JE-2025-01-005",
+    "contract_id": "ROYALTY-2021-022",
+    "vendor": "NFL Properties",
+    "entry_date": "2025-01-31",
+    "type": "accrual",
+    "amount": 12500,
+    "description": "Monthly royalty accrual - NFL content licensing",
+    "period": "2025-01"
+  },
+  {
+    "entry_id": "JE-2025-01-006",
+    "contract_id": "ROYALTY-2023-041",
+    "vendor": "ARM Holdings",
+    "entry_date": "2025-01-31",
+    "type": "accrual",
+    "amount": 450000,
+    "description": "Monthly royalty accrual - ARM processor licensing",
+    "period": "2025-01"
+  },
+  {
+    "entry_id": "JE-2025-02-006",
+    "contract_id": "ROYALTY-2023-041",
+    "vendor": "ARM Holdings",
+    "entry_date": "2025-02-28",
+    "type": "accrual",
+    "amount": 430000,
+    "description": "Monthly royalty accrual - ARM processor licensing",
+    "period": "2025-02"
+  },
+  {
+    "entry_id": "JE-2025-03-006",
+    "contract_id": "ROYALTY-2023-041",
+    "vendor": "ARM Holdings",
+    "entry_date": "2025-03-31",
+    "type": "accrual",
+    "amount": 460000,
+    "description": "Monthly royalty accrual - ARM processor licensing",
+    "period": "2025-03"
+  },
+  {
+    "entry_id": "JE-2025-03-PAY-006",
+    "contract_id": "ROYALTY-2023-041",
+    "vendor": "ARM Holdings",
+    "entry_date": "2025-03-15",
+    "type": "payment",
+    "amount": -1340000,
+    "description": "Q1 2025 quarterly payment - ARM Holdings",
+    "period": "2025-03"
+  },
+  {
+    "entry_id": "JE-2023-06-007",
+    "contract_id": "ROYALTY-2017-003",
+    "vendor": "Nokia Technologies",
+    "entry_date": "2023-06-30",
+    "type": "accrual",
+    "amount": 500000,
+    "description": "Monthly royalty accrual - Nokia patent licensing",
+    "period": "2023-06"
+  },
+  {
+    "entry_id": "JE-2023-07-007",
+    "contract_id": "ROYALTY-2017-003",
+    "vendor": "Nokia Technologies",
+    "entry_date": "2023-07-31",
+    "type": "accrual",
+    "amount": 500000,
+    "description": "Monthly royalty accrual - Nokia patent licensing",
+    "period": "2023-07"
+  },
+  {
+    "entry_id": "JE-2023-08-007",
+    "contract_id": "ROYALTY-2017-003",
+    "vendor": "Nokia Technologies",
+    "entry_date": "2023-08-31",
+    "type": "accrual",
+    "amount": 500000,
+    "description": "Monthly royalty accrual - Nokia patent licensing",
+    "period": "2023-08"
+  },
+  {
+    "entry_id": "JE-2023-05-PAY-007",
+    "contract_id": "ROYALTY-2017-003",
+    "vendor": "Nokia Technologies",
+    "entry_date": "2023-05-20",
+    "type": "payment",
+    "amount": -6000000,
+    "description": "Annual payment - Nokia (final payment per contract)",
+    "period": "2023-05"
+  }
+]
