@@ -22,6 +22,14 @@
     </header>
 
     <main class="container">
+        {% if demo_mode %}
+        <article class="demo-banner">
+            <strong>🧪 Demo mode</strong> — running without AWS Bedrock credentials.
+            The audit below is computed deterministically from the sample dataset.
+            With Bedrock configured, the same requests are answered by Claude.
+        </article>
+        {% endif %}
+
         <!-- Portfolio Tab -->
         <section id="portfolio" class="tab-content active">
             <h2>Portfolio Overview</h2>

@@ -47,6 +47,7 @@ def index():
         "index.html",
         contracts=contracts,
         ledger=ledger,
+        demo_mode=agent.demo_mode,
         stats={
             "total_contracts": len(contracts),
             "active": active,

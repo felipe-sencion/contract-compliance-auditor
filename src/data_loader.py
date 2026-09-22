@@ -4,8 +4,6 @@ import json
 from datetime import datetime
 from typing import Any
 
-import pandas as pd
-
 from .config import CONTRACTS_FILE, LEDGER_FILE
 
 
@@ -21,8 +19,10 @@ def load_ledger_entries() -> list[dict[str, Any]]:
         return json.load(f)
 
 
-def get_contracts_dataframe() -> pd.DataFrame:
+def get_contracts_dataframe():
     """Load contracts as a pandas DataFrame with parsed dates."""
+    import pandas as pd
+
     contracts = load_contracts()
     df = pd.DataFrame(contracts)
     df["start_date"] = pd.to_datetime(df["start_date"])
@@ -30,8 +30,10 @@ def get_contracts_dataframe() -> pd.DataFrame:
     return df
 
 
-def get_ledger_dataframe() -> pd.DataFrame:
+def get_ledger_dataframe():
     """Load ledger entries as a pandas DataFrame with parsed dates."""
+    import pandas as pd
+
     entries = load_ledger_entries()
     df = pd.DataFrame(entries)
     df["entry_date"] = pd.to_datetime(df["entry_date"])

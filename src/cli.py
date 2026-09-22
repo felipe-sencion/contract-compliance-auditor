@@ -4,6 +4,7 @@ Use this for quick testing without the Streamlit UI.
 """
 
 import argparse
+import os
 import sys
 
 from .agent import ContractComplianceAgent
@@ -45,8 +46,16 @@ def main():
         default=None,
         help="Bedrock model ID (default: from config)",
     )
+    parser.add_argument(
+        "--demo",
+        action="store_true",
+        help="Force demo mode (deterministic audit, no AWS credentials required)",
+    )
 
     args = parser.parse_args()
+
+    if args.demo:
+        os.environ["DEMO_MODE"] = "1"
 
     if not any([args.audit, args.question, args.checklist, args.interactive]):
         parser.print_help()
