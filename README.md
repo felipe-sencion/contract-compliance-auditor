@@ -9,7 +9,7 @@
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-manifests-326CE5)
 ![Demo mode](https://img.shields.io/badge/Demo-runs%20without%20credentials-brightgreen)
 
-> **Live demo:** _URL TBD_ · The demo runs in **credential-free mode** (no AWS account needed) — see [Demo mode](#demo-mode).
+> **Live demo:** https://contract-compliance-auditor.onrender.com/ · The demo runs in **credential-free mode** (no AWS account needed) — see [Demo mode](#demo-mode).
 
 ---
 
