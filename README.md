@@ -25,6 +25,8 @@ This project treats that as an **AI agent problem with a verification harness**,
 
 This is the "closed-loop, verify-your-own-output" pattern applied to a real financial-systems problem.
 
+> **Run the scoring yourself:** `python -m src.cli --demo --evaluate` scores the audit's flagged contracts against the hand-labeled ground truth and prints **precision, recall, F1, and accuracy** with the exact true/false positives and negatives — see [`src/evaluation.py`](src/evaluation.py) and [`tests/test_evaluation.py`](tests/test_evaluation.py). The label set is checked against the deterministic oracle at runtime, so it can't silently drift from the data.
+
 ---
 
 ## What it detects

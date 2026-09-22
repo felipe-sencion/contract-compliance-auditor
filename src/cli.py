@@ -51,13 +51,20 @@ def main():
         action="store_true",
         help="Force demo mode (deterministic audit, no AWS credentials required)",
     )
+    parser.add_argument(
+        "--evaluate",
+        action="store_true",
+        help="Score the audit against known ground truth (precision/recall/F1)",
+    )
 
     args = parser.parse_args()
 
     if args.demo:
         os.environ["DEMO_MODE"] = "1"
 
-    if not any([args.audit, args.question, args.checklist, args.interactive]):
+    if not any(
+        [args.audit, args.question, args.checklist, args.interactive, args.evaluate]
+    ):
         parser.print_help()
         sys.exit(1)
 
@@ -87,6 +94,26 @@ def main():
         print("=" * 60 + "\n")
         checklist = agent.generate_checklist()
         print(checklist)
+
+    if args.evaluate:
+        from . import evaluation
+
+        print("\n" + "=" * 60)
+        print("EVALUATION — findings scored against known ground truth")
+        print("=" * 60 + "\n")
+
+        # Guard: the hand-authored labels must match the oracle-derived labels.
+        evaluation.verify_ground_truth_consistency()
+        print("Ground-truth labels verified against the deterministic oracle.\n")
+
+        # Score the run that was actually produced (LLM report if live, demo
+        # report otherwise). Fall back to running a fresh audit if none yet.
+        report = agent.run_full_audit() if not agent.conversation_history else \
+            agent.conversation_history[-1]["content"]
+        mode = "DEMO (deterministic)" if agent.demo_mode else "LIVE (Bedrock/Claude)"
+
+        result = evaluation.evaluate_report(report)
+        print(evaluation.format_report(result, title=f"Audit report — {mode}"))
 
     if args.interactive:
         print("\n" + "=" * 60)
